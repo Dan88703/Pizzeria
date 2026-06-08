@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "name": "Margherita",
+    "category": "pizza",
+    "price": 12.99,
+    "weight": "450g",
+    "description": "Tomato sauce, fresh mozzarella, basil leaves and extra virgin olive oil",
+    "emoji": "🍕",
+    "tags": ["classic", "vegetarian"],
+    "popular": true
+  },
+  {
+    "id": 2,
+    "name": "Pepperoni",
+    "category": "pizza",
+    "price": 14.99,
+    "weight": "500g",
+    "description": "Tomato sauce, mozzarella, spicy pepperoni and chili flakes",
+    "emoji": "🔥",
+    "tags": ["spicy", "bestseller"],
+    "popular": true
+  },
+  {
+    "id": 3,
+    "name": "Four Cheese",
+    "category": "pizza",
+    "price": 15.99,
+    "weight": "480g",
+    "description": "Mozzarella, parmesan, gorgonzola, ricotta and garlic cream sauce",
+    "emoji": "🧀",
+    "tags": ["cheesy", "vegetarian"],
+    "popular": false
+  },
+  {
+    "id": 4,
+    "name": "Hawaiian",
+    "category": "pizza",
+    "price": 13.99,
+    "weight": "510g",
+    "description": "Tomato sauce, mozzarella, chicken, pineapple and ham",
+    "emoji": "🍍",
+    "tags": ["sweet", "chicken"],
+    "popular": false
+  },
+  {
+    "id": 5,
+    "name": "BBQ Beef",
+    "category": "pizza",
+    "price": 16.99,
+    "weight": "540g",
+    "description": "BBQ sauce, ground beef, red onion, bell pepper and mozzarella",
+    "emoji": "🥩",
+    "tags": ["meaty", "bestseller"],
+    "popular": true
+  },
+  {
+    "id": 6,
+    "name": "Seafood",
+    "category": "pizza",
+    "price": 18.99,
+    "weight": "530g",
+    "description": "White cream sauce, shrimp, mussels, squid, mozzarella and lemon zest",
+    "emoji": "🦐",
+    "tags": ["seafood", "premium"],
+    "popular": false
+  },
+  {
+    "id": 7,
+    "name": "Veggie Delight",
+    "category": "pizza",
+    "price": 12.99,
+    "weight": "490g",
+    "description": "Tomato sauce, eggplant, zucchini, bell pepper, cherry tomatoes, mozzarella",
+    "emoji": "🥦",
+    "tags": ["vegetarian", "healthy"],
+    "popular": false
+  },
+  {
+    "id": 8,
+    "name": "Truffle Mushroom",
+    "category": "pizza",
+    "price": 21.99,
+    "weight": "460g",
+    "description": "Truffle cream sauce, mushrooms, mozzarella, arugula and shaved parmesan",
+    "emoji": "✨",
+    "tags": ["premium", "mushroom"],
+    "popular": false
+  },
+  {
+    "id": 9,
+    "name": "Diablo",
+    "category": "pizza",
+    "price": 14.99,
+    "weight": "500g",
+    "description": "Hot chili sauce, pepperoni, jalapeños, red onion and mozzarella",
+    "emoji": "🌶️",
+    "tags": ["extra spicy", "meaty"],
+    "popular": false
+  },
+  {
+    "id": 10,
+    "name": "Ham & Mushroom",
+    "category": "pizza",
+    "price": 13.99,
+    "weight": "495g",
+    "description": "Tomato sauce, ham, champignons, onion and mozzarella",
+    "emoji": "🍄",
+    "tags": ["classic", "mushroom"],
+    "popular": true
+  },
+  {
+    "id": 11,
+    "name": "Caesar Salad",
+    "category": "salad",
+    "price": 8.99,
+    "weight": "280g",
+    "description": "Romaine lettuce, grilled chicken, parmesan, croutons and caesar dressing",
+    "emoji": "🥗",
+    "tags": ["salad", "chicken"],
+    "popular": true
+  },
+  {
+    "id": 12,
+    "name": "Tiramisu",
+    "category": "dessert",
+    "price": 6.99,
+    "weight": "150g",
+    "description": "Mascarpone, ladyfinger biscuits, espresso, cocoa — the classic Italian dessert",
+    "emoji": "☕",
+    "tags": ["dessert", "italian"],
+    "popular": true
+  },
+  {
+    "id": 13,
+    "name": "Panna Cotta",
+    "category": "dessert",
+    "price": 5.99,
+    "weight": "130g",
+    "description": "Silky cream dessert topped with fresh berry sauce and mint",
+    "emoji": "🍮",
+    "tags": ["dessert", "creamy"],
+    "popular": false
+  },
+  {
+    "id": 14,
+    "name": "Sicily Lemonade",
+    "category": "drink",
+    "price": 3.99,
+    "weight": "400ml",
+    "description": "Fresh squeezed lemon, mint, sparkling water and cane sugar",
+    "emoji": "🍋",
+    "tags": ["drink", "refreshing"],
+    "popular": false
+  },
+  {
+    "id": 15,
+    "name": "Espresso",
+    "category": "drink",
+    "price": 2.99,
+    "weight": "30ml",
+    "description": "Rich Italian espresso made from premium Arabica beans",
+    "emoji": "☕",
+    "tags": ["coffee", "drink"],
+    "popular": false
+  },
+  {
+    "id": 16,
+    "name": "Garlic Bread",
+    "category": "snack",
+    "price": 4.99,
+    "weight": "200g",
+    "description": "Crispy ciabatta with garlic butter, fresh herbs and grated parmesan",
+    "emoji": "🍞",
+    "tags": ["snack", "bread"],
+    "popular": true
+  },
+  {
+    "id": 17,
+    "name": "Bruschetta",
+    "category": "snack",
+    "price": 5.99,
+    "weight": "180g",
+    "description": "Toasted bread with diced tomatoes, basil, garlic and olive oil",
+    "emoji": "🥖",
+    "tags": ["snack", "italian"],
+    "popular": false
+  },
+  {
+    "id": 18,
+    "name": "Calzone",
+    "category": "pizza",
+    "price": 14.99,
+    "weight": "520g",
+    "description": "Folded pizza stuffed with ricotta, ham, mozzarella and tomato sauce",
+    "emoji": "🥟",
+    "tags": ["folded", "meaty"],
+    "popular": false
+  },
+  {
+    "id": 19,
+    "name": "Mozzarella Bites",
+    "category": "snack",
+    "price": 6.99,
+    "weight": "220g",
+    "description": "Crispy fried mozzarella balls served with marinara dipping sauce",
+    "emoji": "🧆",
+    "tags": ["snack", "cheesy"],
+    "popular": true
+  },
+  {
+    "id": 20,
+    "name": "Pizza Rolls",
+    "category": "snack",
+    "price": 7.99,
+    "weight": "250g",
+    "description": "Mini dough rolls stuffed with cheese, pepperoni and tomato sauce",
+    "emoji": "🌀",
+    "tags": ["snack", "bestseller"],
+    "popular": true
+  }
+]
